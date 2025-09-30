@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turismo en Cartagena</title>
+  <!-- Vinculamos el CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Turismo en Cartagena</h1>
+    <p>Descubre la magia de la ciudad amurallada</p>
+  </header>
+
+  <nav>
+    <a href="#lugares">Lugares</a>
+    <a href="#gastronomia">Gastronomía</a>
+    <a href="#video">Video</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="lugares">
+    <article>
+      <h2>Lugares Imperdibles</h2>
+      <p>Cartagena de Indias cuenta con una gran cantidad de atractivos turísticos. Algunos de los más destacados son:</p>
+      <ul>
+        <li>Ciudad Amurallada</li>
+        <li>Castillo de San Felipe</li>
+        <li>Islas del Rosario</li>
+	<li>playas</li>
+      </ul>
+      <img src="C:\Users\Daniel\Desktop\PAGINAWEB\assets\vistacartagena.jpg" alt="Vista de Cartagena">
+      <button onclick="alert('¡Gracias por tu interés en Cartagena!')">Más información</button>
+    </article>
+  </section>
+
+  <section id="gastronomia">
+    <article>
+      <h2>Gastronomía Típica</h2>
+      <p>En Cartagena podrás disfrutar de platos típicos como el arroz con coco, pescado frito y arepas de huevo.</p>
+      
+      <!-- Tabla -->
+      <table>
+        <tr>
+          <th>Plato</th>
+          <th>Descripción</th>
+          <th>Precio Aproximado</th>
+        </tr>
+        <tr>
+          <td>Arroz con coco</td>
+          <td>Arroz dulce preparado con coco y acompañado de pescado</td>
+          <td>$25.000 COP</td>
+        </tr>
+        <tr>
+          <td>Arepa de huevo</td>
+          <td>Arepa frita rellena de huevo y carne</td>
+          <td>$5.000 COP</td>
+        </tr>
+        <tr>
+          <td>Posta Cartagenera</td>
+          <td>Carne de res en salsa dulce típica de la región</td>
+          <td>$30.000 COP</td>
+        </tr>
+      </table>
+    </article>
+  </section>
+
+  <section id="video">
+    <article>
+      <h2>Video de Cartagena</h2>
+      <video controls width="100%" poster="C:\Users\Daniel\Desktop\PAGINAWEB\assets\inicio2.jpg">
+        <source src="C:\Users\Daniel\Desktop\PAGINAWEB\assets\Cartagena, Colombia 🇨🇴 _ Cinematic Tour 4K _ DJI Air 2s _ Sony A6400.mp4">
+        Tu navegador no soporta la reproducción de videos.
+      </video>
+
+      <h3>Mapa interactivo</h3>
+      <!-- Iframe para mapa -->
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3923.9344543288507!2d-75.55181752434727!3d10.391049689754868!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef62f8e3c3b585b%3A0x32d2d5f3efac7e3c!2sCartagena%20de%20Indias%2C%20Bol%C3%ADvar!5e0!3m2!1ses!2sco!4v1693679300000!5m2!1ses!2sco"></iframe>
+    </article>
+  </section>
+
+  <footer id="contacto">
+    <p>&copy; 2025 Turismo en Cartagena | 
+      <a href="mailto:info@turismocartagena.com" style="color:white;">Contáctanos</a>
+    </p>
+  </footer>
+</body>
+</html>
